@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List của tôi</title>
+    <!-- Nhúng file CSS vào HTML -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Danh sách công việc</h1>
+        
+        <div class="input-group">
+            <input type="text" id="taskInput" placeholder="Bạn muốn làm gì hôm nay?">
+            <button id="addTaskBtn">Thêm</button>
+        </div>
+
+        <!-- Nơi chứa danh sách công việc sẽ được JS thêm vào -->
+        <ul id="taskList"></ul>
+    </div>
+
+    <!-- Nhúng file JS vào HTML (Luôn để ở cuối thẻ body) -->
+    <script src="script.js"></script>
+</body>
+</html>
