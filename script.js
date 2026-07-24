@@ -21,6 +21,10 @@ function addTask() {
     const li = document.createElement('li');
     li.innerText = taskText; // Nhét chữ bạn vừa gõ vào thẻ <li>
 
+    li.onclick = function() {
+        li.classList.toggle('completed'); // Thêm hoặc bỏ class 'completed' khi click vào công việc
+    };
+    
     // Tạo ra một nút Xóa cho công việc đó
     const deleteBtn = document.createElement('button');
     deleteBtn.innerText = "Xóa";
