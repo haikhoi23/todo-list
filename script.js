@@ -19,7 +19,11 @@ function addTask() {
     
     // Tạo ra một thẻ <li> mới
     const li = document.createElement('li');
-    li.innerText = taskText; // Nhét chữ bạn vừa gõ vào thẻ <li>
+    //li.innerText = taskText; // Nhét chữ bạn vừa gõ vào thẻ <li>
+
+    const taskSpan = document.createElement('span');
+    taskSpan.innerText = taskText;
+    li.appendChild(taskSpan);
 
     li.onclick = function() {
         li.classList.toggle('completed'); // Thêm hoặc bỏ class 'completed' khi click vào công việc

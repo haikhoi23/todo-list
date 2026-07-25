@@ -71,7 +71,10 @@ li {
 }
 
 .completed {
-    text-decoration: line-through;
-    color: #a0a0a0;
     background: #e9ecef;
+}
+
+.completed span {
+    text-decoration: line-through;
+    color: #6c757d;
 }
