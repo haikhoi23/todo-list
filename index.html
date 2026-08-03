@@ -10,9 +10,13 @@
 <body>
     <div class="container">
         <h1>Danh sách công việc</h1>
-        
+        <p id="progressText">Hoàn thành 0 / 0 công việc</p>
         <div class="input-group">
             <input type="text" id="taskInput" placeholder="Bạn muốn làm gì hôm nay?">
+            <div class="time-inputs">
+                <label>Bắt đầu: <input type="datetime-local" id="startTimeInput"></label>
+                <label>Kết thúc: <input type="datetime-local" id="endTimeInput"></label>
+            </div>
             <button id="addTaskBtn">Thêm</button>
         </div>
 

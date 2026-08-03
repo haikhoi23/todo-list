@@ -21,8 +21,32 @@ h1 {
 
 .input-group {
     display: flex;
+    flex-direction: column;
     gap: 10px;
     margin-bottom: 20px;
+}
+
+.time-inputs {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    font-size: 13px;
+    color: #555;
+}
+
+.time-inputs label {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.time-inputs input {
+    margin-top: 5px;
+    padding: 6px;
+}
+
+.container {
+    width: 400px;
 }
 
 input {
@@ -77,4 +101,23 @@ li {
 .completed span {
     text-decoration: line-through;
     color: #6c757d;
+}
+
+#progressText {
+    text-align: center;
+    font-weight: bold;
+    color: #555;
+    margin-top: -10px;
+    margin-bottom: 20px;
+}
+
+.task-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.task-time {
+    font-size: 12px;
+    color: #888;
+    margin-top: 4px;
 }
